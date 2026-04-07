@@ -1,50 +1,42 @@
-# Welcome to your Expo app 👋
+# 🌴 MATE (Makan Angin Terengganu)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+MATE is a web and mobile tourism application designed to help tourists explore Terengganu more easily while promoting local businesses.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Live Demo
+🔗 https://your-vercel-link.vercel.app  
 
-   ```bash
-   npm install
-   ```
+> ⚠️ Note: This repository contains the source code only.  
+> The live demo is deployed on Vercel.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Features
+- 📍 Business & attraction listing  
+- ⭐ Review and rating system  
+- 🗺️ Itinerary planning  
+- 📏 Distance calculation using Haversine formula  
+- 👤 Role-based system (Tourist, Business Owner, Admin)  
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🛠️ Technologies Used
+- React Native (Mobile App)
+- HTML, CSS, JavaScript (Web App)
+- Firebase (Authentication & Realtime Database)
+- Vercel (Deployment)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 📌 Project Description
+MATE aims to enhance the travel experience in Terengganu by providing a centralized platform for discovering attractions, planning trips, and supporting local businesses through digital exposure.
 
-When you're ready, run:
+---
 
+## ⚙️ Installation (Optional for Developers)
 ```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+git clone https://github.com/yourusername/MATE.git
+cd MATE
+npm install
+npm start
